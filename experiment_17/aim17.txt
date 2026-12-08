@@ -1,0 +1,2 @@
+experiment 17
+aim : Write the program to print the multiplication table grid pattern from 1 to 6 (rows 1 to 6 and columns 1 to 6).
