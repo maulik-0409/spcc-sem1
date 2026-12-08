@@ -1,0 +1,2 @@
+experiment 19
+aim : Write program to Display Prime Numbers Between Intervals Using Function.
